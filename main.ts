@@ -1,7 +1,7 @@
 import F from'fs';
 const IN=process.env.MAKEFUN_INPUT_DIR||'/input';
 const OUT=process.env.MAKEFUN_OUTPUT_DIR||'/output';
-function err(c){throw {e:c}}
+function err(c){throw c}
 function E(v){return {e:v}}
 const VAL=E('#VALUE!'),NUM=E('#NUM!'),DIV=E('#DIV/0!'),NA=E('#N/A'),REF=E('#REF!'),NAME=E('#NAME?'),CIRC=E('#CIRC!');
 function isBool(v){return typeof v==='boolean'}
